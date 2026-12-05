@@ -6,6 +6,7 @@ pipeline {
         IMAGE_NAME = 'fittrack-dashboard'
         K8S_DEPLOYMENT = 'fittrack-deployment'
         K8S_CONTAINER = 'fittrack'
+        KUBECONFIG = '/var/lib/jenkins/.kube/config'
     }
 
     stages {
